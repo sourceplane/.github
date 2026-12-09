@@ -1,6 +1,6 @@
 ## Sourceplane
 
-🌐 [sourceplane.ai](https://www.sourceplane.ai) · [orunbase.com](https://orunbase.com) · [openproduct.live](https://openproduct.live) · [orun.work](https://orun.work) · [X](https://x.com/orunbase) · [LinkedIn](https://www.linkedin.com/company/orunbase) · [Discord](https://discord.gg/tGMzCwsP5) · [YouTube](https://www.youtube.com/@orunbase)
+🌐 [sourceplane.ai](https://www.sourceplane.ai) · [orunbase.com](https://orunbase.com) · [openproduct.live](https://openproduct.live) · [orun.work](https://orun.work) · [X](https://x.com/orunbase) · [LinkedIn](https://www.linkedin.com/company/orunbase) · [Discord](https://discord.gg/KhgwhKffQ) · [YouTube](https://www.youtube.com/@orunbase)
 
 **Platform discipline as code.** We build tools that let teams declare their platform's standards once — as intent — and have every repo, pipeline and coding agent follow them.
 
